@@ -5,7 +5,6 @@ import {
   getFeatured,
   getRelated,
   getSizeBand,
-  type FilterState,
 } from '@/lib/filters'
 
 const makeProduct = (overrides: Partial<Product> = {}): Product => ({
