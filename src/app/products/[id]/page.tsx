@@ -77,7 +77,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
         </div>
 
         <div>
-          <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+          <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent-text">
             {CATEGORY_LABELS[product.category]}
           </p>
           <h1 className="mt-2 text-3xl font-black tracking-tight">{product.name}</h1>
@@ -98,7 +98,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
             aria-label="29cmスペック"
             className="mt-8 rounded-3xl border-2 border-accent/40 bg-accent/5 p-6"
           >
-            <h2 className="font-mono text-xs font-bold uppercase tracking-[0.2em] text-accent">
+            <h2 className="font-mono text-xs font-bold uppercase tracking-[0.2em] text-accent-text">
               Why 29cm — 処分費用 ¥0 の証明
             </h2>
             <ul className="mt-5 space-y-5 text-sm">

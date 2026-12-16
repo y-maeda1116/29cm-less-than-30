@@ -31,7 +31,7 @@ export function RulerBar() {
           ))}
         </div>
         <span
-          className="absolute -top-9 -translate-x-1/2 font-mono text-[10px] font-bold leading-none text-accent"
+          className="absolute -top-9 -translate-x-1/2 font-mono text-[10px] font-bold leading-none text-accent-text"
           style={{ left: MARKER_POSITION }}
           aria-hidden
         >

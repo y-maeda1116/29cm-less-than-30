@@ -3,6 +3,8 @@
 @theme {
   --color-accent: #e8590c;
   --color-accent-strong: #c94a08;
+  /* 文字に使うアクセント色。白背景で 4.5:1 を満たす濃さ（ダークでは元の色に戻す） */
+  --color-accent-text: #c2410c;
   --font-sans: var(--font-zen-kaku), "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
   --font-mono: var(--font-plex-mono), ui-monospace, "SF Mono", monospace;
   --animate-fade-up: fade-up 0.6s ease-out both;
@@ -36,6 +38,12 @@
       opacity: 1;
       transform: none;
     }
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-accent-text: #e8590c;
   }
 }
 

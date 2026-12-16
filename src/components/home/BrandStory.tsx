@@ -20,7 +20,7 @@ export function BrandStory() {
   return (
     <section id="story" className="scroll-mt-24 border-t border-zinc-200 bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-900">
       <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
-        <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+        <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent-text">
           Brand Story
         </p>
         <h2 className="mt-2 max-w-xl text-2xl font-black leading-tight tracking-tight sm:text-4xl">
