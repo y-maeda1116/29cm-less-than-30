@@ -7,7 +7,7 @@ export function FeaturedProducts() {
 
   return (
     <section className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
-      <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+      <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent-text">
         Featured
       </p>
       <h2 className="mt-2 text-2xl font-black tracking-tight sm:text-3xl">

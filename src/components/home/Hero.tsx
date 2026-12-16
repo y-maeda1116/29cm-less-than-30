@@ -7,7 +7,7 @@ export function Hero() {
     <section className="mx-auto max-w-6xl px-4 pb-20 pt-16 sm:px-6 sm:pt-24">
       <p
         style={{ animationDelay: '0s' }}
-        className="animate-fade-up font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent"
+        className="animate-fade-up font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent-text"
       >
         Less than 30 — all products under 29.9 cm
       </p>

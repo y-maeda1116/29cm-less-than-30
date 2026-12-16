@@ -28,7 +28,7 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
           />
         </div>
         <div className="space-y-2 p-4">
-          <p className="text-[10px] font-bold uppercase tracking-widest text-zinc-400">
+          <p className="text-[10px] font-bold uppercase tracking-widest text-zinc-500 dark:text-zinc-400">
             {CATEGORY_LABELS[product.category]}
           </p>
           <h3 className="font-bold leading-snug">{product.name}</h3>

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function ProductsPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-      <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+      <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent-text">
         Products
       </p>
       <h1 className="mt-2 text-3xl font-black tracking-tight sm:text-4xl">

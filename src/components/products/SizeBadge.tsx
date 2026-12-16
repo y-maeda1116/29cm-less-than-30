@@ -4,7 +4,7 @@ import { getSizeBand } from '@/lib/filters'
 const BAND_STYLES: Record<SizeBand, string> = {
   under15: 'border-zinc-300 text-zinc-600 dark:border-zinc-700 dark:text-zinc-400',
   under25: 'border-zinc-500 text-zinc-800 dark:border-zinc-400 dark:text-zinc-200',
-  limit: 'border-accent bg-accent/10 font-bold text-accent',
+  limit: 'border-accent bg-accent/10 font-bold text-accent-text',
 }
 
 export function SizeBadge({ maxSize }: { maxSize: number }) {
