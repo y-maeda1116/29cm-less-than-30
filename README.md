@@ -10,7 +10,7 @@
 ## 技術スタック
 
 - Next.js 16（App Router / SSG）
-- TypeScript 7
+- TypeScript 7（`@typescript/native`。eslint と Next.js が読む API は `@typescript/typescript6` で、公式の side-by-side 構成）
 - Tailwind CSS 4（@theme デザイントークン）
 - Motion（マイクロインタラクション）
 - Vitest / Playwright（ユニットテスト / E2E）
