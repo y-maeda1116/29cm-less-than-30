@@ -10,6 +10,8 @@ interface ProductImageProps {
   sizes?: string
   className?: string
   priority?: boolean
+  /** Unsplash の画像を要求する幅（px）。未指定なら元の URL のまま */
+  width?: number
 }
 
 export function ProductImage({
@@ -19,9 +21,11 @@ export function ProductImage({
   sizes = '(min-width: 1024px) 33vw, 100vw',
   className,
   priority = false,
+  width,
 }: ProductImageProps) {
   const [failed, setFailed] = useState(false)
-  const resolvedSrc = failed ? `https://picsum.photos/seed/${seed}/1200/1200` : src
+  const sized = width ? src.replace(/([?&]w=)\d+/, `$1${width}`) : src
+  const resolvedSrc = failed ? `https://picsum.photos/seed/${seed}/1200/1200` : sized
 
   return (
     <Image

@@ -1,12 +1,22 @@
 import type { Metadata } from 'next'
-import { Zen_Kaku_Gothic_New, IBM_Plex_Mono } from 'next/font/google'
+import { IBM_Plex_Mono } from 'next/font/google'
+import localFont from 'next/font/local'
 import './globals.css'
 import { Header } from '@/components/layout/Header'
 import { Footer } from '@/components/layout/Footer'
 
-const zenKaku = Zen_Kaku_Gothic_New({
-  weight: ['400', '500', '700', '900'],
-  subsets: ['latin'],
+/**
+ * Zen Kaku Gothic New（400/700/900）。サイトで使う文字だけに絞ったサブセットを同梱している。
+ * next/font/google は日本語を数百のスライスに分けて配るため、初期表示で大量のリクエストが走る。
+ * 文字を追加したら、Google Fonts CSS API の `text=` に使用文字を渡して取り直すこと。
+ */
+const zenKaku = localFont({
+  src: [
+    { path: '../fonts/zen-400.woff2', weight: '400', style: 'normal' },
+    { path: '../fonts/zen-700.woff2', weight: '700', style: 'normal' },
+    { path: '../fonts/zen-900.woff2', weight: '900', style: 'normal' },
+  ],
+  display: 'swap',
   variable: '--font-zen-kaku',
 })
 
