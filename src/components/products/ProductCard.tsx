@@ -1,7 +1,4 @@
-'use client'
-
 import Link from 'next/link'
-import { motion } from 'motion/react'
 import type { Product } from '@/types/product'
 import { CATEGORY_LABELS } from '@/lib/constants'
 import { formatPrice } from '@/lib/format'
@@ -17,10 +14,8 @@ interface ProductCardProps {
 export function ProductCard({ product, priority = false }: ProductCardProps) {
   return (
     <Link href={`/products/${product.id}`} data-testid="product-card" className="group block">
-      <motion.div
-        whileHover={{ y: -4 }}
-        transition={{ duration: 0.2 }}
-        className="h-full overflow-hidden rounded-2xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-950"
+      <div
+        className="h-full transition-transform duration-200 group-hover:-translate-y-1 overflow-hidden rounded-2xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-950"
       >
         <div className="relative aspect-square overflow-hidden">
           <ProductImage
@@ -28,6 +23,7 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
             alt={product.name}
             seed={product.id}
             priority={priority}
+            width={640}
             className="object-cover transition-transform duration-300 group-hover:scale-105"
           />
         </div>
@@ -42,7 +38,7 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
             <WasteBadge wasteType={product.wasteType} />
           </div>
         </div>
-      </motion.div>
+      </div>
     </Link>
   )
 }

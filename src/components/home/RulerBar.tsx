@@ -1,7 +1,3 @@
-'use client'
-
-import { motion } from 'motion/react'
-
 const TICKS = Array.from({ length: 31 }, (_, index) => index)
 const MAJOR_TICKS = [0, 5, 10, 15, 20, 25, 30]
 /** 29.9cm の位置（%）。30cm = 100% */
@@ -9,11 +5,8 @@ const MARKER_POSITION = `${(29.9 / 30) * 100}%`
 
 export function RulerBar() {
   return (
-    <motion.div
-      initial={{ opacity: 0, scaleX: 0.85 }}
-      animate={{ opacity: 1, scaleX: 1 }}
-      transition={{ duration: 0.9, ease: 'easeOut' }}
-      className="origin-left"
+    <div
+      className="origin-left animate-ruler-in"
       role="img"
       aria-label="0cmから30cmの定規。29.9cmの位置にアクセント色の限界線マーカーがある"
     >
@@ -50,6 +43,6 @@ export function RulerBar() {
           aria-hidden
         />
       </div>
-    </motion.div>
+    </div>
   )
 }
