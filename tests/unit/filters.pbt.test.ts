@@ -1,4 +1,4 @@
-import fc from 'fast-check'
+import * as fc from 'fast-check'
 import { describe, expect, it } from 'vitest'
 import type { Product, SizeBand } from '@/types/product'
 import { SIZE_BANDS } from '@/types/product'
