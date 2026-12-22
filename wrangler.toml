@@ -1,6 +1,9 @@
-# Cloudflare Pages — 静的エクスポートで配信
-# ビルドはローカルまたはダッシュボードのビルド設定で行う:
-#   STATIC_EXPORT=1 npm run build && npx wrangler pages deploy out
+# Cloudflare Workers（Static Assets）— 静的エクスポートをそのまま配信する。Worker のコードはなし
+# ビルドはダッシュボードの設定（Workers Builds）またはローカルで行う:
+#   STATIC_EXPORT=1 npm run build && npx wrangler deploy
 name = "29cm-less-than-30"
 compatibility_date = "2026-08-29"
-pages_build_output_dir = "out"
+
+[assets]
+directory = "./out"
+not_found_handling = "404-page"

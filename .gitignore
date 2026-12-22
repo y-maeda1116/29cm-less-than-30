@@ -56,3 +56,6 @@ test-results/
 
 # next output: export (GitHub Pages)
 out
+
+# wrangler
+.wrangler/

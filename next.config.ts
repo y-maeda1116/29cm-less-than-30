@@ -1,6 +1,6 @@
 import type { NextConfig } from 'next'
 
-/** 静的エクスポート（Netlify / Cloudflare Pages / Render 等）。basePathなし */
+/** 静的エクスポート（Netlify / Cloudflare Workers / Render 等）。basePathなし */
 const isStaticExport = process.env.STATIC_EXPORT === '1'
 /** GitHub Pages ビルド。静的エクスポート + リポジトリサブパスの basePath */
 const isGitHubPages = process.env.GITHUB_PAGES === '1'

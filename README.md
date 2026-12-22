@@ -40,7 +40,7 @@ npm run dev        # http://localhost:3000
 | モード | ビルドコマンド | 出力 | 対応プラットフォーム |
 |---|---|---|---|
 | サーバー | `npm run build` | `.next/` | Vercel / Railway / fly.io |
-| 静的エクスポート | `STATIC_EXPORT=1 npm run build` | `out/` | Netlify / Cloudflare Pages / Render |
+| 静的エクスポート | `STATIC_EXPORT=1 npm run build` | `out/` | Netlify / Cloudflare Workers / Render |
 
 GitHub Pagesは静的エクスポートにリポジトリサブパスの `basePath` を加えた `GITHUB_PAGES=1 npm run build` を使用し、ワークフロー（`.github/workflows/deploy.yml`）がmainブランチへのプッシュ時に自動デプロイします。
 
@@ -56,10 +56,10 @@ GitHub Pagesは静的エクスポートにリポジトリサブパスの `basePa
 STATIC_EXPORT=1 npm run build && netlify deploy --prod --dir=out
 ```
 
-**Cloudflare Pages** — `wrangler.toml` を同梱（ビルドはローカルまたはダッシュボード設定で実行）:
+**Cloudflare Workers**（Static Assets）— `wrangler.toml` を同梱（ビルドはローカルまたはダッシュボード設定で実行）:
 
 ```bash
-STATIC_EXPORT=1 npm run build && npx wrangler pages deploy out
+STATIC_EXPORT=1 npm run build && npx wrangler deploy
 ```
 
 **Render** — `render.yaml`（Blueprint）を同梱。ダッシュボードで New → Blueprint としてリポジトリを選択します。
